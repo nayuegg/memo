@@ -4,63 +4,51 @@
 Softbank: SB IG、SB追加調査、SB ∞AI提案、SBニュース、Softbank モーメントAI
 docomo: docomoアンバサダー、ahamo、ahamo 2、ahamo自主提案
 
-**電機・エレクトロニクス
-**
+**電機・エレクトロニクス**
+
 Sony: Sony年間、SGC
 Samsung: Samsungピッチ、キックオフ、レポート、Social領域全体定例、KPI、情報集約、2Q上申、横山さん、火曜に向けて、ACN引き継ぎ
 
-**自動車・輸送機器
-**
+**自動車・輸送機器**
 YAMAHA: 0812_定常レポート検討DDイ…
 Honda: Honda CES-トライブ分析、本田技研 - TDMヒアリング
 
-**外食・フードデリバリー
-**
+**外食・フードデリバリー**
 McDonald’s: McD TikTok Golden Recipe、飯野さん、McDバックアップ
 Uber: Uber Eats
 
-**飲料・食品
-**
+**飲料・食品**
 ドルチェグスト、ネスカフェ投稿分析_0716、うどーなつ、クーリッシュ
 
-**コスメ・日用品
-**
+**コスメ・日用品**
 KATE SNS分析、ユニチャーム
 
-**金融
-**
+**金融**
 Home Credit（推測）、アセットマネジメントOne
 
-**交通・航空
-**
+**交通・航空**
 ANA X
 
-**EC・小売広告
-**
+**EC・小売広告**
 Amazon Ads、Amazon Ads Insights、Amazon_3月
 
-**ラグジュアリー・ファッション
-**
+**ラグジュアリー・ファッション**
 CHANEL AI
 
-**エンタメ・テーマパーク
-**
+**エンタメ・テーマパーク**
 USJ
 
 **ブライダル**
 
 オーネット
 
-**海外・出張
-**
+**海外・出張**
 モンゴル、シアトル出張
 
-**自社プロダクト開発
-**
+**自社プロダクト開発**
 バズ投稿タグ付け、無限AI Social/Buzz、無限AI Social検索機能、TDM LLM、TDM for TikTok、コミュニティ分析PoC、IG画像解析、IG手元作業、レポートAI化、カテゴリ付与、300Tribe振り直し
 
-**業種横断：AI・データ・研究
-**
+**業種横断：AI・データ・研究**
 
 動画予測、AI LAB、Owned Human、AWSハッカソン、AWSコーディングエージェント、DD Hackathon、Google Hackathon、無限AI Ads｜山崎先生、dj AIセンター PdM、Kaggle勉強会、Kaggleロードマップ、JSAI2024、東大発表、東大研究
 
